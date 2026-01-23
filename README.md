@@ -6,7 +6,7 @@ Me chamo Breno Ponciano, tenho 31 anos, em 2019 me formei em Arquitetura e Urban
 
 <p align="left">
     </a> 
-    <a href="https://github.com/Larissakich?tab=repositories&sort=stargazers">
+    <a href="https://github.com/bponciano?tab=repositories&sort=stargazers">
         <img 
             alt="Total de estrelas" 
             title="Total de estrelas GitHub" 
