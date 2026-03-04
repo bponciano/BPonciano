@@ -1,29 +1,11 @@
 # Breno Ponciano
 
-**`Analista de Dados em Desenvolvimento`**
+Arquiteto e Urbanista (2019) com 6 anos de experiência na construção civil, atuando com análise técnica de projetos, orçamentação, planejamento e controle financeiro. 
 
-Me chamo Breno Ponciano, tenho 31 anos, em 2019 me formei em Arquitetura e Urbanismo, trabelhei 6 anos com projetos arquitetônicos e no ramo da construção cívil, porém, em 2025 resolvi trilhar o caminho da tecnologia, ingressei na faculdade de Engenharia de Software, mas a área que mais me chamou atenção até o momento foi a de dados, hje tenho feito cursos e busco estudar focando na analise e administração de dados.
+Atualmente graduando em Engenharia de Software, com foco direcionado para a área de Dados — especialmente Análise de Dados, Business Intelligence e Administração de Bancos de Dados.
 
-<p align="left">
-    </a> 
-    <a href="https://github.com/bponciano?tab=repositories&sort=stargazers">
-        <img 
-            alt="Total de estrelas" 
-            title="Total de estrelas GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/stars/bponciano?color=55960c&style=for-the-badge&labelColor=488207&logo=star&label=estrelas"
-        />
-    </a>
-    <a href="https://github.com/bponciano?tab=followers">
-        <img 
-            alt="Seguidores" 
-            title="Me siga no GitHub" 
-            src="https://custom-icon-badges.demolab.com/github/followers/bponciano?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Seguidores&logoColor=white"
-        />
-    </a>
-</p>
 
 ---
-
 ### 🤖 Linguagens e Tecnologias
 
 <img 
@@ -50,9 +32,42 @@ Me chamo Breno Ponciano, tenho 31 anos, em 2019 me formei em Arquitetura e Urban
     style="padding-right: 10px;" 
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/sqldeveloper/sqldeveloper-original.svg" 
 />
+<br/>
+## 🎯 Objetivo
 
-<br/>
-<br/>
+Atuar como Analista de Dados Júnior / BI Analyst / Data Analyst, aplicando pensamento analítico, modelagem de dados e geração de insights orientados a negócio.
+
+## 🧠 Competências Técnicas
+
+- Python para Análise de Dados (Pandas, Matplotlib)
+- SQL (SQLite, modelagem relacional, consultas complexas)
+- Manipulação, limpeza e transformação de dados
+- Análise exploratória de dados (EDA)
+- Construção de dashboards e visualizações
+- Conceitos de modelagem de dados
+
+## 📊 Background Analítico
+
+Experiência prática com:
+- Análise de volume de propostas enviadas
+- Taxa de conversão comercial
+- Margem média de contratos
+- Controle de faturamento
+- Resumos financeiros e acompanhamento de indicadores
+
+## 🚀 Atualmente Estudando
+
+- Banco de Dados Relacionais e Normalização
+- Estruturas de Dados
+- Estatística aplicada à análise de dados
+- Boas práticas em pipelines de dados
+
+## 📌 Interesses
+
+- Data Analytics
+- Business Intelligence
+- Engenharia de Dados
+- Automação de processos com Python
 
 ### 📊 Estatísticas
 
