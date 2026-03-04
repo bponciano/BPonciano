@@ -61,15 +61,16 @@ Me chamo Breno Ponciano, tenho 31 anos, em 2019 me formei em Arquitetura e Urban
     align="left" 
     alt="GitHub Stats" 
     height="200" 
-    style="padding-right: 10px;" 
-    src="https://github-readme-stats.vercel.app/api?username=bponciano&show_icons=true&theme=tokyonight&include_all_commits=true&locale=pt-br" 
+    style="padding-right: 10px; border: none;" 
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=bponciano&theme=tokyonight" 
   />
 
-<img 
-      align="left" 
-      alt="GitHub Stats" 
-      height="200" 
-      src="https://github-readme-stats.vercel.app/api/top-langs/?username=bponciano&theme=tokyonight&layout=compact&custom_title=Tecnologias&langs_count=9" 
+  <img 
+    align="left" 
+    alt="GitHub Streak" 
+    height="200" 
+    style="border: none;"
+    src="https://streak-stats.demolab.com?user=bponciano&theme=tokyonight" 
   />
-
 </p>
+
